@@ -1,1 +1,5 @@
 - [Reunião kickoff 26/01](https://sharing.clickup.com/90152399341/t/h/86c8c68bc/CU2XBKQTQD5QDYA)
+- [Reunião discovery 02/02](https://sharing.clickup.com/90152399341/t/h/86c8c6hf4/URXWX9KSY7KRIEG)
+- [Reunião stakeholder 09/02](https://sharing.clickup.com/90152399341/t/h/86c8c6phy/802QCRMC5BIIE3L)
+- [Reunião análise proposta 16/02](https://sharing.clickup.com/90152399341/t/h/86c8c6rvj/O1YKD6YNCHDSD3P)
+- [Reunião análise proposta 23/02](https://sharing.clickup.com/90152399341/t/h/86c8gm4uw/PQYQ7FX7LGPXM5Q)
