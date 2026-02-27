@@ -1,1 +1,1 @@
-- Something here
+- [Reunião kickoff 26/01](https://sharing.clickup.com/90152399341/t/h/86c8c68bc/CU2XBKQTQD5QDYA)
