@@ -13,3 +13,7 @@ Orientadores:
 - Filipe Freitas - [filipe.freitas@isel.pt](mailto:filipe.freitas@isel.pt), ISEL;
 
 - Fátima Cardoso - [mlcardoso@escs.ipl.pt](mailto:mlcardoso@escs.ipl.pt), ESCS;
+
+Gestão de Tarefas:
+
+- [Quadro Kanban](https://sharing.clickup.com/90152399341/b/h/2kyr0wfd-575/1c1e04136243233)
