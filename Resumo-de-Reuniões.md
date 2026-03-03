@@ -3,3 +3,4 @@
 - [Reunião stakeholder 09/02](https://sharing.clickup.com/90152399341/t/h/86c8c6phy/802QCRMC5BIIE3L)
 - [Reunião análise proposta 16/02](https://sharing.clickup.com/90152399341/t/h/86c8c6rvj/O1YKD6YNCHDSD3P)
 - [Reunião análise proposta 23/02](https://sharing.clickup.com/90152399341/t/h/86c8gm4uw/PQYQ7FX7LGPXM5Q)
+- [Reunião análise proposta + modelo EA 02/03](https://sharing.clickup.com/90152399341/t/h/86c8jeg3b/D868HTFKE54BE94)
